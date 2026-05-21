@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Politique de confidentialité — TwitchClipper</title>
+  <meta name="description" content="Politique de confidentialité de TwitchClipper, outil personnel de publication de clips Twitch sur TikTok." />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <nav>
+    <div class="nav-inner">
+      <a class="nav-brand" href="index.html">Twitch<span>Clipper</span></a>
+      <ul class="nav-links">
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="privacy.html" class="active">Confidentialité</a></li>
+        <li><a href="terms.html">Conditions</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main>
+
+    <div class="page-header">
+      <h1>Politique de confidentialité</h1>
+      <p class="meta">Dernière mise à jour : 21 mai 2026</p>
+    </div>
+
+    <div class="highlight-box">
+      <p>
+        <strong>En résumé :</strong> TwitchClipper est un outil strictement personnel.
+        Il n'accède qu'au compte TikTok de son développeur, ne collecte aucune donnée
+        personnelle de tiers, ne dispose d'aucun serveur, et supprime les fichiers vidéo
+        immédiatement après publication.
+      </p>
+    </div>
+
+    <div class="policy-content">
+
+      <h2>1. Présentation de l'application</h2>
+      <p>
+        TwitchClipper est un outil logiciel développé et utilisé à titre exclusivement
+        personnel par son créateur. Il surveille des streams Twitch publics, détecte
+        automatiquement les moments forts via l'activité du chat, enregistre des extraits
+        vidéo de 30 à 60 secondes, les formate au ratio 9:16, puis les publie sur le
+        compte TikTok du développeur via l'API officielle TikTok.
+      </p>
+      <p>
+        Il s'agit d'un outil à <strong>utilisateur unique</strong> : son créateur.
+        Aucun tiers ne l'utilise, ne s'y connecte, ni n'y crée de compte.
+      </p>
+
+      <h2>2. Données collectées</h2>
+      <p>TwitchClipper <strong>ne collecte aucune donnée personnelle</strong> appartenant à des tiers. Plus précisément :</p>
+      <ul>
+        <li>Aucune information sur les spectateurs Twitch n'est enregistrée (noms, messages, pseudonymes).</li>
+        <li>Aucune donnée d'utilisateur TikTok tiers n'est accédée, lue ou stockée.</li>
+        <li>Aucun formulaire d'inscription, compte utilisateur ou base de données n'existe.</li>
+        <li>Aucun cookie ni technologie de suivi n'est utilisé dans cet outil.</li>
+      </ul>
+      <p>
+        L'activité du chat Twitch est analysée uniquement de façon agrégée (nombre de messages
+        par seconde) afin de détecter les pics d'activité. Aucun message individuel n'est
+        conservé.
+      </p>
+
+      <h2>3. Données TikTok</h2>
+      <p>
+        L'application interagit avec l'API TikTok via le protocole OAuth 2.0 avec
+        la permission <strong><code>video.publish</code> uniquement</strong>.
+        Cette permission permet exclusivement de publier des vidéos sur le compte
+        TikTok du développeur.
+      </p>
+      <ul>
+        <li>Le token d'accès OAuth est stocké localement sur la machine du développeur uniquement.</li>
+        <li>Aucune donnée provenant de TikTok (profil, abonnés, commentaires, fil d'actualité) n'est lue ou stockée.</li>
+        <li>L'accès TikTok est strictement limité à l'opération de publication (<code>video.publish</code>).</li>
+        <li>Le token n'est jamais partagé avec un tiers ou transmis à un serveur externe.</li>
+      </ul>
+
+      <h2>4. Traitement local des vidéos</h2>
+      <p>
+        L'intégralité du traitement vidéo s'effectue <strong>en local sur la machine
+        du développeur</strong>. Aucun serveur cloud, aucun service tiers de traitement
+        vidéo ne reçoit les fichiers.
+      </p>
+      <ul>
+        <li>Les fichiers vidéo temporaires sont créés localement pendant le traitement.</li>
+        <li>Ils sont <strong>supprimés automatiquement</strong> après chaque upload TikTok réussi.</li>
+        <li>Aucune sauvegarde permanente des vidéos n'est conservée par l'outil.</li>
+      </ul>
+
+      <h2>5. Absence de serveur et de transmission de données</h2>
+      <p>
+        TwitchClipper ne possède aucune infrastructure serveur. Il s'exécute entièrement
+        en local (machine personnelle du développeur). Aucune donnée n'est transmise
+        à un service tiers, à l'exception :
+      </p>
+      <ul>
+        <li>De l'API Twitch (lecture du flux de chat en temps réel, données publiques).</li>
+        <li>De l'API TikTok (upload de la vidéo finale sur le compte du développeur).</li>
+      </ul>
+      <p>
+        Ces deux API sont utilisées conformément à leurs conditions d'utilisation respectives.
+      </p>
+
+      <h2>6. Sécurité</h2>
+      <p>
+        Le token OAuth TikTok est stocké dans un fichier de configuration local,
+        accessible uniquement par le système d'exploitation de la machine du développeur.
+        Aucune transmission non chiffrée n'est effectuée — toutes les communications
+        avec les API Twitch et TikTok s'effectuent via HTTPS.
+      </p>
+
+      <h2>7. Droits et contact</h2>
+      <p>
+        Dans la mesure où aucune donnée personnelle de tiers n'est collectée, aucune
+        demande de droit d'accès, de rectification ou de suppression ne peut être adressée
+        concernant des données inexistantes.
+      </p>
+      <p>
+        Pour toute question relative à cette politique de confidentialité, vous pouvez
+        contacter le développeur à l'adresse suivante :
+      </p>
+      <p><a href="mailto:mth.coding@gmail.com">mth.coding@gmail.com</a></p>
+
+      <h2>8. Modifications</h2>
+      <p>
+        Cette politique peut être mise à jour en cas d'évolution de l'outil.
+        La date de dernière mise à jour est indiquée en haut de cette page.
+      </p>
+
+    </div>
+
+  </main>
+
+  <footer>
+    <ul class="footer-links">
+      <li><a href="index.html">Accueil</a></li>
+      <li><a href="privacy.html">Politique de confidentialité</a></li>
+      <li><a href="terms.html">Conditions d'utilisation</a></li>
+    </ul>
+    <p>© 2026 TwitchClipper — Outil personnel, non commercial.</p>
+  </footer>
+
+</body>
+</html>

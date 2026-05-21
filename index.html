@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TwitchClipper — Clips automatiques Twitch vers TikTok</title>
+  <meta name="description" content="TwitchClipper est un outil personnel qui détecte automatiquement les moments forts d'un stream Twitch et les publie en format vertical sur TikTok." />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <nav>
+    <div class="nav-inner">
+      <a class="nav-brand" href="index.html">Twitch<span>Clipper</span></a>
+      <ul class="nav-links">
+        <li><a href="index.html" class="active">Accueil</a></li>
+        <li><a href="privacy.html">Confidentialité</a></li>
+        <li><a href="terms.html">Conditions</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main>
+
+    <section class="hero">
+      <div class="badge">Outil personnel · Usage privé</div>
+      <h1>TwitchClipper</h1>
+      <p class="subtitle">
+        Détection automatique des moments forts d'un stream Twitch,
+        formatage vertical et publication sur TikTok — le tout en local, sans serveur.
+      </p>
+    </section>
+
+    <h2 class="section-title">Comment ça fonctionne</h2>
+
+    <div class="steps">
+      <div class="step">
+        <div class="step-num">01</div>
+        <h3>Surveillance du chat</h3>
+        <p>L'outil écoute en temps réel l'activité du chat Twitch et détecte les pics d'engagement.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">02</div>
+        <h3>Enregistrement du clip</h3>
+        <p>Un extrait de 30 à 60 secondes centré sur le moment fort est automatiquement capturé.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">03</div>
+        <h3>Formatage 9:16</h3>
+        <p>La vidéo est recadrée et encodée au format vertical optimisé pour TikTok.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">04</div>
+        <h3>Publication TikTok</h3>
+        <p>Le clip est publié automatiquement sur le compte TikTok du développeur via l'API officielle.</p>
+      </div>
+    </div>
+
+    <h2 class="section-title">À propos de l'application</h2>
+
+    <div class="card">
+      <h2>Un outil strictement personnel</h2>
+      <p>
+        TwitchClipper est développé et utilisé par une seule personne : son créateur.
+        Il ne s'agit pas d'un service commercial, d'une plateforme multi-utilisateurs,
+        ni d'un produit distribué au public.
+      </p>
+      <p>
+        L'ensemble du traitement (capture vidéo, encodage, upload) s'effectue
+        <strong>en local sur la machine du développeur</strong>. Aucun serveur externe
+        n'est impliqué. Les fichiers vidéo temporaires sont supprimés immédiatement
+        après chaque publication.
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>Intégration TikTok</h2>
+      <p>
+        L'application utilise l'<strong>API officielle TikTok (Content Posting API)</strong>
+        avec la permission <code>video.publish</code> uniquement, afin de publier des
+        vidéos sur le compte TikTok de son créateur (<a href="https://www.tiktok.com/@mth.clipping" target="_blank" rel="noopener">@mth.clipping</a>).
+      </p>
+      <ul>
+        <li>Aucun accès aux données d'autres utilisateurs TikTok</li>
+        <li>Aucune lecture de contenu TikTok (fil d'actualité, commentaires, etc.)</li>
+        <li>Seul le scope <code>video.publish</code> est demandé</li>
+        <li>L'OAuth est utilisé exclusivement pour le compte du développeur</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>Contenu Twitch</h2>
+      <p>
+        Les extraits proviennent de streams Twitch diffusés publiquement.
+        L'outil respecte les conditions d'utilisation de Twitch et ne capture
+        que du contenu déjà accessible librement en direct.
+      </p>
+    </div>
+
+    <div class="contact-card">
+      <h2>Contact</h2>
+      <p>Pour toute question concernant cet outil :</p>
+      <a href="mailto:mth.coding@gmail.com">mth.coding@gmail.com</a>
+    </div>
+
+  </main>
+
+  <footer>
+    <ul class="footer-links">
+      <li><a href="index.html">Accueil</a></li>
+      <li><a href="privacy.html">Politique de confidentialité</a></li>
+      <li><a href="terms.html">Conditions d'utilisation</a></li>
+    </ul>
+    <p>© 2026 TwitchClipper — Outil personnel, non commercial.</p>
+  </footer>
+
+</body>
+</html>
